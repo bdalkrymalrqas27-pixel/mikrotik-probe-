@@ -1,4 +1,4 @@
-# mikrotik-probe-
+
 # mikrotik-probe
 
 Small C++ + Python CLI for checking RouterOS management ports on authorized targets.
